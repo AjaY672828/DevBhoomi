@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "msedge",
+            "name": "http://10.201.111.169:5000/index.html",
+            "request": "launch",
+            "url": "http://10.201.111.169:5000/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://10.201.111.169:5000/auli-ski-snow.html",
+            "request": "launch",
+            "url": "http://10.201.111.169:5000/auli-ski-snow.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://10.201.111.169:5000/tehri-dhanaulti.html",
+            "request": "launch",
+            "url": "http://10.201.111.169:5000/tehri-dhanaulti.html"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "type": "msedge",
+            "name": "http://10.201.111.169:5000/DevBhoomi1123-main/index.html",
+            "request": "launch",
+            "url": "http://10.201.111.169:5000/DevBhoomi1123-main/index.html"
+        }
+    ]
+}
